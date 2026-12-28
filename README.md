@@ -8,9 +8,9 @@
 | Field | Details |
 | :--- | :--- |
 | **Name** | Raj Singh |
-| **Roll No.** | `[Update Roll No.]` |
+| **Roll No.** | 2500320310095 |
 | **Branch & Year** | B.Tech 2nd Year – ECE |
-| **Section** | `[A / B]` |
+| **Section** | A |
 | **Semester / Session** | III (ODD Semester) / 2026-27 |
 | **Course Name & Code** | FSD Workshop-I (`25VA351`) |
 | **Faculty Member** | Mr. Zishan |
