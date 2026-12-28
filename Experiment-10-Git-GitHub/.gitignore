@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# Environment variables & secrets (NEVER commit these)
+.env
+.env.local
+*.env
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
