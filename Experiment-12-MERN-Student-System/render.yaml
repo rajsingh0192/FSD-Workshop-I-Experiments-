@@ -1,0 +1,25 @@
+services:
+  # Backend API (Express + MongoDB)
+  - type: web
+    name: fsd-sms-backend
+    runtime: docker
+    rootDir: Experiment-12-MERN-Student-System/backend
+    plan: free
+    envVars:
+      - key: PORT
+        value: "5000"
+      - key: MONGODB_URI
+        sync: false   # Set your MongoDB Atlas URI in the Render dashboard
+      - key: CLIENT_ORIGIN
+        sync: false   # Set your deployed frontend URL (e.g. https://fsd-sms-frontend.onrender.com)
+
+  # Frontend (React + Vite Static Site)
+  - type: web
+    name: fsd-sms-frontend
+    runtime: static
+    rootDir: Experiment-12-MERN-Student-System/frontend
+    buildCommand: npm ci && npm run build
+    staticPublishPath: dist
+    envVars:
+      - key: VITE_API_BASE_URL
+        sync: false   # Set your deployed backend URL (e.g. https://fsd-sms-backend.onrender.com)
